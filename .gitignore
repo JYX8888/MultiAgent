@@ -1,0 +1,14 @@
+__pycache__/
+
+.idea/
+
+.vscode/
+
+chat.html
+
+.env
+
+chroma_db/
+memory_db/
+
+node_modules/
